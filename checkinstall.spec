@@ -30,12 +30,12 @@ package management utilities.
 
 %prep
 %setup -q -n %{name}-%{fversion}
-%patch0 -p1 -b .mdv
-%patch2 -p0
-%patch3 -p0 -b .glibc
-%patch4 -p1 -b .buildroot
+%patch 0 -p1 -b .mdv
+%patch 2 -p0
+%patch 3 -p0 -b .glibc
+%patch 4 -p1 -b .buildroot
 ln -s installwatch installwatch-0.7.0beta5
-%patch5 -p1
+%patch 5 -p1
 
 %build
 %make
